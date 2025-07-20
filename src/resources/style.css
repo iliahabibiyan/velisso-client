@@ -1,0 +1,83 @@
+.root {
+    -fx-background-image: url("/images/background.png");
+    -fx-background-size: 100% 100%;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+}
+
+.text-field {
+    -fx-background-color: black;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 14px;
+}
+
+.text-field .text {
+    -fx-fill: white;
+}
+
+.text-field .prompt-text {
+    -fx-fill: #aaaaaa;
+}
+
+.combo-box {
+    -fx-background-color: black;
+    -fx-border-color: white;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: black;
+    -fx-text-fill: white;
+}
+
+.text-area {
+    -fx-background-color: black;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 14px;
+}
+
+.text-area .content {
+    -fx-background-color: black;
+}
+
+
+#loginButton {
+    -fx-background-color: linear-gradient(to right, #FFD700, #FFA500);
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.6), 8, 0, 0, 2);
+    -fx-border-color: #FFD700;
+    -fx-border-width: 1.5;
+}
+
+
+#signUpButton {
+    -fx-background-color: linear-gradient(to right, #FFD700, #FFA500);
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255, 215, 0, 0.6), 8, 0, 0, 2);
+    -fx-border-color: #FFD700;
+    -fx-border-width: 1.5;
+}
