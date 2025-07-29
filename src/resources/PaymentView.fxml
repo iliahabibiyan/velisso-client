@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="362.0" prefWidth="271.0" spacing="15" style="-fx-background-color: #1e1e1e;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PaymentController">
+
+    <Label style="-fx-font-size: 24; -fx-text-fill: white;" text="Order Payment" />
+
+    <Label fx:id="orderIdLabel" style="-fx-text-fill: white;" text="Order's id: #" />
+    <Label fx:id="amountLabel" style="-fx-text-fill: white;" text="amount: 0 dollar" />
+
+    <TextField fx:id="cardNumberField" promptText="card number" style="-fx-background-color: #2d2d2d; -fx-text-fill: white;" />
+
+    <Button fx:id="payButton" onAction="#onPayClicked" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 14;" text="Pay" />
+
+    <Label fx:id="messageLabel" style="-fx-text-fill: orange;" text="" wrapText="true" />
+
+</VBox>
